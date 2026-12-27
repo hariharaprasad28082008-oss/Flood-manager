@@ -1,0 +1,2 @@
+{"name":"backend","type":"module","scripts":{"start":"node --env-file=.env server.js"},
+"dependencies":{"express":"^5","pg":"^8","jsonwebtoken":"^9","bcryptjs":"^3","helmet":"^8","express-rate-limit":"^8","socket.io":"^4"}}
